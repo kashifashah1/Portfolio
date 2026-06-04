@@ -1,0 +1,41 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-3fc2ec5b57ce094c.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-98a0bdaa30757bda.js",
+      "static/chunks/main-app-feb98b4b76c3d1dc.js",
+      "static/chunks/app/_not-found/page-baba0b215deebb85.js"
+    ],
+    "/Kashifa_Shah_Resume.pdf/route": [
+      "static/chunks/webpack-3fc2ec5b57ce094c.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-98a0bdaa30757bda.js",
+      "static/chunks/main-app-feb98b4b76c3d1dc.js",
+      "static/chunks/app/Kashifa_Shah_Resume.pdf/route-8a4b94b86a581e76.js"
+    ],
+    "/api/contact/route": [
+      "static/chunks/webpack-3fc2ec5b57ce094c.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-98a0bdaa30757bda.js",
+      "static/chunks/main-app-feb98b4b76c3d1dc.js",
+      "static/chunks/app/api/contact/route-8a4b94b86a581e76.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-3fc2ec5b57ce094c.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-98a0bdaa30757bda.js",
+      "static/chunks/main-app-feb98b4b76c3d1dc.js",
+      "static/css/8b214d8dcb212b1c.css",
+      "static/chunks/app/layout-d4ec1d3afafdfe98.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-3fc2ec5b57ce094c.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-98a0bdaa30757bda.js",
+      "static/chunks/main-app-feb98b4b76c3d1dc.js",
+      "static/chunks/9-de99e1e53981aa6e.js",
+      "static/chunks/app/page-69d113cde56746c0.js"
+    ]
+  }
+}
